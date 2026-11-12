@@ -1,6 +1,6 @@
-h1
+h1,h2,h3
 {
-    color: blue;
+    color: red;
 }
 
 html
@@ -15,9 +15,12 @@ body
     margin:  0;
     padding: 0;
     background-image:
-        url("images\\Whimsical Forest Waterfall Clearing.png"),
-        url("images\\layer-mountains.png"),
-        url("images\\layer-clouds.png");
+        url("images\\Enchanted Forest Cottage Village (1).png"),
+        url("images\\Whimsical Snowy Mountain Forestscape.png"),
+        url("images\\layer-clouds.png"),
+        url("images\\Whimsical Moonlit Nebula Sky.png");
+
+
     background-repeat: repeat-x;
     background-size: auto 100vh;
     background-attachment: fixed;
@@ -61,3 +64,13 @@ section
     height: 100vh;
     flex-shrink: 0;
 }
+
+#about-me  .section-content
+{
+    background-color: blanchedalmond;
+    width: 30%;
+    height: 40%;
+    position: relevant;
+    left: 20%;
+    top: 20%;
+} 

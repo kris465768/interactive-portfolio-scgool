@@ -15,12 +15,8 @@ body
     margin:  0;
     padding: 0;
     background-image:
-        url("images\\Enchanted Forest Cottage Village (1).png"),
-        url("images\\Whimsical Snowy Mountain Forestscape.png"),
-        url("images\\layer-clouds.png"),
-        url("images\\Whimsical Moonlit Nebula Sky.png");
-
-
+        url("images/layer-clouds.png"),
+        url("images/shell.png");
     background-repeat: repeat-x;
     background-size: auto 100vh;
     background-attachment: fixed;
@@ -28,9 +24,9 @@ body
 
 .circle-border
 {
-    width: 10em;
-    border: 1px solid blue;
-    border-radius: 50%;
+    width: 20em;
+
+    border-radius: 100%;
 }
 
 .face-right
@@ -43,6 +39,7 @@ body
     bottom:   2em;
     left:     2em;
     position: fixed;
+    width: 15em;
 
     animation: bobbing 1s ease-in-out infinite alternate;
 }
@@ -74,3 +71,35 @@ section
     left: 20%;
     top: 20%;
 } 
+
+#about-me .section-content
+{
+    background: url("images/section-bg.png") center / 100% 100% no-repeat;
+    width: 60%;
+    aspect-ratio: 1672 / 941;
+
+    box-sizing: border-box;
+    margin-top: 0;
+    padding: 8% 14%;
+
+    display: flex;
+    flex-direction: column;
+
+    font-family: "Georgia", serif;
+    text-align: center;
+    font-variant: small-caps;
+    letter-spacing: 0.1em;
+
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.5));
+}
+
+#about-me h2
+{
+    margin-top: 0;
+    margin-bottom: auto;
+}
+
+#about-me p
+{
+    margin-bottom: auto;
+}

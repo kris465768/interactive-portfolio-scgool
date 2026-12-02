@@ -23,9 +23,9 @@ document.addEventListener("scroll", (event) =>
     var progress    = (positionX / screenWidth) * maxWidth;
 
     if (progress < pastProgress)
-        avatarCanvas.classList.remove("face-right");
-    else if (progress > pastProgress)
         avatarCanvas.classList.add("face-right");
+    else if (progress > pastProgress)
+        avatarCanvas.classList.remove("face-right");
 
     var layerPositions = "";
     for (var i = 0; i < paralaxSpeeds.length; i++)
